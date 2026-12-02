@@ -2,7 +2,7 @@
 
 面向中文学术论文、技术论文与 LaTeX 稿件的写作 skill，与审阅、重构、润色 skill [`academic-editor-zh`](https://github.com/modenicheng/academic-editor-zh) 配套使用。
 
-它不讲泛泛的写作套话，而是把 [`academic-editor-zh`](https://github.com/modenicheng/academic-editor-zh) 中用于审稿与编辑的具体规则——中文学术语风、读者信息取舍、抽象黑话与英文直译警报词、防御性写作与三类边界、项目内部信息清理、LaTeX 引用规范——全部转为"落笔时直接执行"的约束，让 AI 在起草与续写阶段就能避开常见问题。
+它将 [`academic-editor-zh`](https://github.com/modenicheng/academic-editor-zh) 中用于审稿与编辑的具体规则——中文学术语风、读者信息取舍、抽象黑话与英文直译警报词、防御性写作与三类边界、项目内部信息清理、LaTeX 引用规范——全部转为"落笔时直接执行"的约束，让 AI 在起草与续写阶段就能避开常见问题。
 
 ## 核心约束
 
